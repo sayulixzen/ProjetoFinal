@@ -1,6 +1,5 @@
 <?php
 session_start();
-require_once 'config.php';
 
 $busca = $_GET['busca'] ?? '';
 $tipo  = $_GET['tipo'] ?? 'todas';
